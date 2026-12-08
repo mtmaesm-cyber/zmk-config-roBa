@@ -35,29 +35,6 @@
 };
 
 / {
-    combos {
-        compatible = "zmk,combos";
-
-        mb1 {
-            bindings = <&mkp MB1>;
-            key-positions = <18 19>;
-        };
-
-        mb2 {
-            bindings = <&mkp MB2>;
-            key-positions = <19 20>;
-        };
-
-        mb4 {
-            bindings = <&mkp MB4>;
-            key-positions = <30 31>;
-        };
-
-        mb5 {
-            bindings = <&mkp MB5>;
-            key-positions = <31 32>;
-        };
-    };
 
     keymap {
         compatible = "zmk,keymap";
