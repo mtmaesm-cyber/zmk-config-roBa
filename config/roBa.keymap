@@ -64,7 +64,7 @@
 &kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 JP_HANZEN  &lt 1 SPACE  &lt 3 TAB      &kp BACKSPACE  &lt 1 ENTER                             &kp ESC
             >;
 
-            sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
+            sensor-bindings = <&inc_dec_kp DOWN UP>;
         };
 
         NUM {
