@@ -95,7 +95,7 @@
                 <&macro_release>,
                 <&macro_param_1to1 &mkp MACRO_PLACEHOLDER>,
                 <&macro_tap>,
-                <&sl 4>;
+                <&sl 2>;
 
             label = "MKP_EXIT_AML";
         };
@@ -117,10 +117,10 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W         &kp E         &kp R                     &kp T                                      &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A      &kp S         &kp D         &kp F                     &kp G        &mkp MB4       &mkp MB1       &kp H        &kp J  &lt 5 K    &kp L    &kp MINUS
-&kp Z      &kp X         &kp C         &kp V                     &kp B        &lt 2 B        &mkp MB2       &kp N        &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
-&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &mt LEFT_SHIFT JP_HANZEN  &lt 1 SPACE  &lt 5 TAB      &kp BACKSPACE  &lt 1 ENTER                             &kp ESC
+&kp Q      &kp W         &kp E         &kp R            &kp T                                      &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A      &kp S         &kp D         &kp F            &kp G        &mkp MB4       &mkp MB1       &kp H        &kp J  &lt 3 K    &kp L    &kp MINUS
+&kp Z      &kp X         &kp C         &kp V            &kp B        &lt 4 B        &mkp MB2       &kp N        &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
+&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 2 JP_HANZEN  &lt 1 SPACE  &lt 3 TAB      &kp BACKSPACE  &lt 1 ENTER                             &kp ESC
             >;
 
             sensor-bindings = <&inc_dec_kp DOWN_ARROW UP_ARROW>;
@@ -135,16 +135,16 @@
             >;
         };
 
-        BLUETOOTH {
+        SHIFT {
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5                             &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11      &trans       &trans        &trans        &trans        &trans        &trans
-&trans  &trans  &trans  &trans  &trans   &kp F12      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
-&trans  &trans  &trans  &trans  &trans   &trans       &trans       &trans                                                  &bt BT_CLR_ALL
+&to_layer_0 Q      &to_layer_0 W         &to_layer_0 E         &to_layer_0 R      &to_layer_0 T                                                    &to_layer_0 Y      &to_layer_0 U      &to_layer_0 I      &to_layer_0 O       &to_layer_0 P
+&to_layer_0 A      &to_layer_0 S         &to_layer_0 D         &to_layer_0 F      &to_layer_0 G      &trans                 &to_layer_0 SEMICOLON  &to_layer_0 H      &mkp_exit_AML MB1  &lt 0 K            &mkp_exit_AML MB2   &to_layer_0 MINUS
+&to_layer_0 Z      &to_layer_0 X         &to_layer_0 C         &to_layer_0 V      &to_layer_0 B      &to_layer_0 LANG1      &to_layer_0 COLON      &to_layer_0 N      &to_layer_0 M      &to_layer_0 COMMA  &to_layer_0 PERIOD  &to_layer_0 SLASH
+&to_layer_0 LCTRL  &to_layer_0 LEFT_WIN  &to_layer_0 LEFT_ALT  &to_layer_0 LANG2  &to_layer_0 SPACE  &to_layer_0 TAB        &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                            &to_layer_0 ESC
             >;
         };
 
-        FUNCTION {
+        FUNCTION_MOUSE {
             bindings = <
 &kp F1  &kp F2  &kp F3  &kp F4  &kp F5                                &kp RC(HOME)       &kp RC(END)         &kp JP_LBRACE       &kp JP_RBRACE        &kp JP_PIPE
 &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11      &trans          &kp RC(PAGE_UP)    &mkp MB1            &kp RA(UP_ARROW)    &mkp MB2             &kp JP_CARET
@@ -153,21 +153,12 @@
             >;
         };
 
-        MOUSE {
+        BLUETOOTH {
             bindings = <
-&to_layer_0 Q      &to_layer_0 W         &to_layer_0 E         &to_layer_0 R      &to_layer_0 T                                                    &to_layer_0 Y      &to_layer_0 U      &to_layer_0 I      &to_layer_0 O       &to_layer_0 P
-&to_layer_0 A      &to_layer_0 S         &to_layer_0 D         &to_layer_0 F      &to_layer_0 G      &trans                 &to_layer_0 SEMICOLON  &to_layer_0 H      &mkp_exit_AML MB1  &lt 5 K            &mkp_exit_AML MB2   &to_layer_0 MINUS
-&to_layer_0 Z      &to_layer_0 X         &to_layer_0 C         &to_layer_0 V      &to_layer_0 B      &to_layer_0 LANG1      &to_layer_0 COLON      &to_layer_0 N      &to_layer_0 M      &to_layer_0 COMMA  &to_layer_0 PERIOD  &to_layer_0 SLASH
-&to_layer_0 LCTRL  &to_layer_0 LEFT_WIN  &to_layer_0 LEFT_ALT  &to_layer_0 LANG2  &to_layer_0 SPACE  &to_layer_0 TAB        &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                            &to_layer_0 ESC
-            >;
-        };
-
-        SCROLL {
-            bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5                                &kp RC(HOME)       &kp RC(END)         &kp JP_LBRACE       &kp JP_RBRACE        &kp JP_PIPE
-&kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11      &trans          &kp RC(PAGE_UP)    &mkp MB1            &kp RA(UP_ARROW)    &mkp MB2             &kp JP_UNDERSCORE
-&trans  &trans  &trans  &trans  &trans   &kp F12      &trans          &kp RC(PAGE_DOWN)  &kp RA(LEFT_ARROW)  &kp RA(DOWN_ARROW)  &kp RA(RIGHT_ARROW)  &kp JP_YEN
-&trans  &trans  &trans  &trans  &trans   &trans       &kp LS(DELETE)  &trans                                                                          &trans
+&trans  &trans  &trans  &trans  &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&trans  &trans  &trans  &trans  &trans  &trans      &trans       &trans        &trans        &trans        &trans        &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
+&trans  &trans  &trans  &trans  &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
             >;
         };
     };
