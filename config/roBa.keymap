@@ -137,10 +137,10 @@
 
         SHIFT {
             bindings = <
-&kp LS(Q)          &to_layer_0 W         &to_layer_0 E         &to_layer_0 R      &to_layer_0 T                                                    &to_layer_0 Y      &to_layer_0 U      &to_layer_0 I      &to_layer_0 O       &to_layer_0 P
-&to_layer_0 A      &to_layer_0 S         &to_layer_0 D         &to_layer_0 F      &to_layer_0 G      &trans                 &to_layer_0 SEMICOLON  &to_layer_0 H      &mkp_exit_AML MB1  &lt 0 K            &mkp_exit_AML MB2   &to_layer_0 MINUS
-&to_layer_0 Z      &to_layer_0 X         &to_layer_0 C         &to_layer_0 V      &to_layer_0 B      &to_layer_0 LANG1      &to_layer_0 COLON      &to_layer_0 N      &to_layer_0 M      &to_layer_0 COMMA  &to_layer_0 PERIOD  &to_layer_0 SLASH
-&to_layer_0 LCTRL  &to_layer_0 LEFT_WIN  &to_layer_0 LEFT_ALT  &to_layer_0 LANG2  &to_layer_0 SPACE  &to_layer_0 TAB        &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                            &to_layer_0 ESC
+&kp LS(Q)  &kp LS(W)  &to_layer_0 LS(A)  &kp LS(R)  &kp LS(T)                              &kp LS(Y)      &kp LS(U)  &kp LS(I)      &kp LS(O)       &kp LS(P)
+&kp LS(A)  &kp LS(S)  &kp LS(D)          &kp LS(F)  &kp LS(G)  &trans      &trans          &kp LS(H)      &kp LS(J)  &kp LS(K)      &kp LS(L)       &kp LS(MINUS)
+&kp LS(Z)  &kp LS(X)  &kp LS(C)          &kp LS(V)  &kp LS(B)  &trans      &trans          &kp LS(N)      &kp LS(M)  &kp LS(COMMA)  &kp LS(PERIOD)  &kp LS(SLASH)
+&trans     &trans     &trans             &trans     &trans     &trans      &kp LS(DELETE)  &kp LS(ENTER)                                            &trans
             >;
         };
 
