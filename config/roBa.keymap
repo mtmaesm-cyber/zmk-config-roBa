@@ -70,7 +70,7 @@
         NUM_MOUSE {
             bindings = <
 &kp JP_ASTERISK  &kp N7        &kp N8        &kp N9        &kp JP_EQUAL                                    &kp HOME       &kp END         &kp JP_LBRACKET  &kp JP_RBRACKET  &kp JP_AT
-&kp SLASH        &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp MINUS     &kp JP_DQUOTE         &trans      &kp PAGE_UP    &mkp MB1        &kp UP_ARROW     &mkp MB2         &kp SEMICOLON
+&kp SLASH        &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp MINUS     &kp JP_DQUOTE         &trans      &kp PAGE_UP    &mkp MB1        &lt 3 UP_ARROW   &mkp MB2         &kp SEMICOLON
 &kp JP_TILDE     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp JP_PLUS   &kp JP_AMPERSAND      &trans      &kp PAGE_DOWN  &kp LEFT_ARROW  &kp DOWN_ARROW   &kp RIGHT_ARROW  &mt RIGHT_SHIFT JP_COLON
 &kp LCTRL        &kp N0        &kp DOT       &trans        &trans        &trans                &kp DELETE  &kp LS(ENTER)                                                    &trans
             >;
@@ -85,7 +85,7 @@
             >;
         };
 
-        FUNCTION {
+        FUNCTION_SCROOL {
             bindings = <
 &kp F1  &kp F2  &kp F3  &kp F4  &kp F5                                &kp RC(HOME)       &kp RC(END)         &kp JP_LBRACE       &kp JP_RBRACE        &kp JP_PIPE
 &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11      &trans          &kp RC(PAGE_UP)    &mkp MB1            &kp RA(UP_ARROW)    &mkp MB2             &kp JP_CARET
